@@ -1,0 +1,25 @@
+{
+  "title": "Entropy, order and random fields in platinum crystals",
+  "description": "<p>In platinum only the isotope 195, which is 33.8% of the atoms, has a nuclear spin, and this spin is 1/2. The places being random, this is a problem of percolation, for a crystal where each atom has 12 neighbors. The coupling between neighbors was measured in the 1960s, by using spin echoes, but not its sign, and no order was found, down to 0.3 microkelvin. By simulating random permutations, we find that for a ferromagnetic coupling, natural platinum should order at about 0.047 microkelvin, and the pure isotope at 0.38 microkelvin. For an antiferromagnetic coupling the same holds at negative temperatures, and by looking again at the old echoes, we find a weak evidence that this is the true case. For ordering the natural metal one must remove about 67% of the entropy of the spins, and this is more than what was done in the experiments. We prove that the entropy of such a ferromagnet differs from its limit at zero temperature by at most a constant times T<sup>1/2</sup>, for any places of the spins, and that close to the percolation threshold the part to be removed goes to about 77%. We study then the atoms of iron, which are always present, and create random fields. Dario, Harel and Peled proved that for classical spins, in Gaussian random fields which are invariant under rotations, the magnetization in a small uniform field h is at most of order h<sup>1/4</sup>. We prove that this holds for spins 1/2 at random places, with an explicit constant, and we study the fields coming from random sources. Finally, we estimate the size of the domains. They should be much bigger in the metal enriched in the isotope 195, and the order should be searched there, but only after removing the iron, which is abundant in the existing samples.</p><p>This record contains the paper and the programs, in Python and C.</p><p>Use of AI: this work was done together with Claude 5.6 (Anthropic), who wrote most of the text, proofs, programs and computations, in discussion with the author. GPT (OpenAI) wrote a report on an earlier version, with corrections and with some of the results and proofs, notably the bound for the entropy, the result on Gaussian sources at random places, and the fourth moment of the resonance line.</p>",
+  "upload_type": "publication",
+  "publication_type": "preprint",
+  "creators": [
+    {
+      "name": "Banica, Teodor",
+      "affiliation": "CY Cergy Paris Université",
+      "orcid": "0000-0003-4680-0364"
+    }
+  ],
+  "keywords": [
+    "platinum",
+    "nuclear magnetism",
+    "diluted ferromagnet",
+    "percolation",
+    "entropy",
+    "random fields",
+    "Imry-Ma argument",
+    "random permutations",
+    "spin echo",
+    "negative temperatures"
+  ]
+}
